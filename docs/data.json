@@ -1,1 +1,77 @@
-{"updated": null, "tracked_clusters": 0, "flagged_issues": 0, "top": []}
+{
+  "updated": "2026-12-24T13:28:12Z",
+  "tracked_clusters": 17,
+  "flagged_issues": 17,
+  "top": [
+    {
+      "fingerprint": "5d91e2c00fe770f3",
+      "patterns": [
+        "private-address"
+      ],
+      "repos": [
+        "AI-WorkDeck/aiworkdeck#2631"
+      ],
+      "count": 1,
+      "max_amount": null,
+      "first_seen": "2026-12-24T13:28:12Z",
+      "last_seen": "2026-12-24T13:28:12Z",
+      "worst_verdict": "suspicious"
+    },
+    {
+      "fingerprint": "f3110ee45c1abbcf",
+      "patterns": [
+        "private-address"
+      ],
+      "repos": [
+        "AI-WorkDeck/aiworkdeck#2630"
+      ],
+      "count": 1,
+      "max_amount": null,
+      "first_seen": "2026-12-24T13:28:12Z",
+      "last_seen": "2026-12-24T13:28:12Z",
+      "worst_verdict": "suspicious"
+    },
+    {
+      "fingerprint": "3870b814dee8708b",
+      "patterns": [
+        "private-address"
+      ],
+      "repos": [
+        "AI-WorkDeck/aiworkdeck#2629"
+      ],
+      "count": 1,
+      "max_amount": null,
+      "first_seen": "2026-12-24T13:28:12Z",
+      "last_seen": "2026-12-24T13:28:12Z",
+      "worst_verdict": "suspicious"
+    },
+    {
+      "fingerprint": "e9e172fae53af52d",
+      "patterns": [
+        "private-address"
+      ],
+      "repos": [
+        "josedab/chronicle#127"
+      ],
+      "count": 1,
+      "max_amount": 25.0,
+      "first_seen": "2026-12-24T13:28:12Z",
+      "last_seen": "2026-12-24T13:28:12Z",
+      "worst_verdict": "suspicious"
+    },
+    {
+      "fingerprint": "301f84525b461645",
+      "patterns": [
+        "private-address"
+      ],
+      "repos": [
+        "liana-banyan/librarian-mcp#68"
+      ],
+      "count": 1,
+      "max_amount": 50.0,
+      "first_seen": "2026-12-24T13:28:12Z",
+      "last_seen": "2026-12-24T13:28:12Z",
+      "worst_verdict": "suspicious"
+    }
+  ]
+}
