@@ -1,0 +1,26 @@
+name: scan
+on:
+  schedule:
+    - cron: "11,41 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python tools/scan.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Commit dataset
+        run: |
+          git config user.name "scambait-bot"
+          git config user.email "scambait-bot@users.noreply.github.com"
+          git add dataset docs/data.json
+          git diff --cached --quiet || git commit -m "dataset: $(date -u +%FT%TZ)"
+          git push
