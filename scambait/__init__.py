@@ -1,0 +1,1 @@
+"""scambait — bounty scam detection."""
