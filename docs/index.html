@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>scambait — bounty scam radar</title>
+<style>
+  :root { color-scheme: dark; }
+  body { background:#0b0b0f; color:#e8e8ea; font:16px/1.6 system-ui,sans-serif; max-width:860px; margin:0 auto; padding:32px 20px; }
+  h1 { font-size:2rem; margin-bottom:.2em; } h1 span { color:#ff4757; }
+  .tag { color:#9a9aa5; margin-bottom:2em; }
+  .counters { display:flex; gap:16px; flex-wrap:wrap; margin:1.5em 0; }
+  .metric { background:#15151c; border:1px solid #26262f; border-radius:12px; padding:16px 22px; min-width:150px; }
+  .metric b { display:block; font-size:1.9rem; color:#ff4757; }
+  .metric small { color:#9a9aa5; }
+  table { width:100%; border-collapse:collapse; margin-top:1em; }
+  th,td { text-align:left; padding:8px 10px; border-bottom:1px solid #26262f; font-size:.92rem; }
+  th { color:#9a9aa5; font-weight:600; }
+  code,pre { background:#15151c; border:1px solid #26262f; border-radius:8px; padding:2px 6px; font-size:.9em; }
+  pre { padding:12px; overflow-x:auto; }
+  a { color:#7aa2ff; }
+  .badge { background:#2a1216; color:#ff8a94; border:1px solid #4a1d24; border-radius:99px; padding:2px 10px; font-size:.8rem; }
+  footer { margin-top:3em; color:#6a6a75; font-size:.85rem; }
+</style>
+</head>
+<body>
+<h1>scam<span>bait</span> <span class="badge">live radar</span></h1>
+<p class="tag">Open-source filter for fake GitHub bounties. Pattern detection + multi-repo clustering. No PII published.</p>
+
+<div class="counters">
+  <div class="metric"><b id="flagged">–</b><small>flagged issues</small></div>
+  <div class="metric"><b id="clusters">–</b><small>scam templates tracked</small></div>
+  <div class="metric"><b id="updated">–</b><small>last scan (UTC)</small></div>
+</div>
+
+<h2>Top bait templates this cycle</h2>
+<table>
+  <thead><tr><th>Template</th><th>Patterns</th><th>Seen in</th><th>Count</th><th>Max $</th></tr></thead>
+  <tbody id="top"><tr><td colspan="5">loading…</td></tr></tbody>
+</table>
+
+<h2>Check any bounty in 2 seconds</h2>
+<pre>git clone https://github.com/digitopia376-sketch/scambait
+python cli.py https://github.com/some/repo/issues/123</pre>
+
+<h2>Or gate your own repo's issues</h2>
+<pre>- uses: digitopia376-sketch/scambait@main
+  with:
+    url: ${{ github.event.issue.html_url }}</pre>
+
+<footer>
+  Dataset: anonymized by design — no author logins, no raw bodies, no wallets.
+  Verdicts are signals, not accusations; always verify payout terms with the maintainer.
+  · <a href="https://github.com/digitopia376-sketch/opentimesheet">OpenTimesheet</a> — the AI employee that feeds this radar.
+</footer>
+<script>
+fetch("data.json").then(r=>r.json()).then(d=>{
+  document.getElementById("flagged").textContent=d.flagged_issues;
+  document.getElementById("clusters").textContent=d.tracked_clusters;
+  document.getElementById("updated").textContent=(d.updated||"").slice(0,16);
+  const tb=document.getElementById("top"); tb.innerHTML="";
+  (d.top||[]).forEach(c=>{
+    const tr=document.createElement("tr");
+    tr.innerHTML=`<td><code>${c.fingerprint}</code></td><td>${(c.patterns||[]).join(", ")}</td><td>${(c.repos||[]).slice(0,3).join(", ")}</td><td>${c.count}</td><td>${c.max_amount?("$"+c.max_amount):"-"}</td>`;
+    tb.appendChild(tr);
+  });
+}).catch(()=>{document.getElementById("top").innerHTML="<tr><td colspan=5>dataset not generated yet — first scan runs within the hour</td></tr>"});
+</script>
+</body>
+</html>
