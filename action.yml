@@ -1,0 +1,14 @@
+name: scambait check
+description: Flag scam-proposal bounty issues before someone wastes hours on them
+inputs:
+  url:
+    description: GitHub issue URL to check
+    required: true
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-python@v5
+      with:
+        python-version: "3.11"
+    - shell: bash
+      run: python "${GITHUB_ACTION_PATH}/cli.py" "${{ inputs.url }}"
