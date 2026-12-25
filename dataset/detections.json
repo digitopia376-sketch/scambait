@@ -1,127 +1,185 @@
 {
-  "updated": "2026-12-25T13:42:03Z",
-  "tracked": 9,
+  "updated": "2026-12-25T19:49:46Z",
+  "tracked": 13,
   "clusters": [
     {
-      "fingerprint": "9637732fa4991668",
+      "fingerprint": "f42f0fe289f34d3a",
       "patterns": [
         "private-address"
       ],
       "repos": [
-        "nick-transition/fitapp#306"
+        "NoFxAiOS/nofx#1800"
+      ],
+      "count": 1,
+      "max_amount": 50.0,
+      "first_seen": "2026-12-25T19:49:46Z",
+      "last_seen": "2026-12-25T19:49:46Z",
+      "worst_verdict": "suspicious"
+    },
+    {
+      "fingerprint": "70b231b6c136bd68",
+      "patterns": [
+        "private-address"
+      ],
+      "repos": [
+        "nick-transition/fitapp#312"
       ],
       "count": 1,
       "max_amount": 100.0,
-      "first_seen": "2026-12-25T13:42:03Z",
-      "last_seen": "2026-12-25T13:42:03Z",
+      "first_seen": "2026-12-25T19:49:46Z",
+      "last_seen": "2026-12-25T19:49:46Z",
       "worst_verdict": "suspicious"
     },
     {
-      "fingerprint": "9b54d3398eb801f7",
-      "patterns": [
-        "proposal-first"
-      ],
-      "repos": [
-        "NoFxAiOS/nofx#1790"
-      ],
-      "count": 1,
-      "max_amount": 50.0,
-      "first_seen": "2026-12-25T13:42:03Z",
-      "last_seen": "2026-12-25T13:42:03Z",
-      "worst_verdict": "suspicious"
-    },
-    {
-      "fingerprint": "59863b728944afd1",
+      "fingerprint": "24d2d1a9d15d7dba",
       "patterns": [
         "private-address"
       ],
       "repos": [
-        "NoFxAiOS/nofx#1788"
+        "welshDog/HyperCode-V1#90"
       ],
       "count": 1,
       "max_amount": 50.0,
-      "first_seen": "2026-12-25T13:42:03Z",
-      "last_seen": "2026-12-25T13:42:03Z",
+      "first_seen": "2026-12-25T19:49:46Z",
+      "last_seen": "2026-12-25T19:49:46Z",
       "worst_verdict": "suspicious"
     },
     {
-      "fingerprint": "eaaf43fdaad4a84b",
-      "patterns": [],
+      "fingerprint": "d46df331f27eb6de",
+      "patterns": [
+        "private-address"
+      ],
       "repos": [
-        "Rohank143/BountyScout#229"
+        "AI-WorkDeck/aiworkdeck#2671"
       ],
       "count": 1,
       "max_amount": null,
-      "first_seen": "2026-12-25T13:42:03Z",
-      "last_seen": "2026-12-25T13:42:03Z",
+      "first_seen": "2026-12-25T19:49:46Z",
+      "last_seen": "2026-12-25T19:49:46Z",
       "worst_verdict": "suspicious"
     },
     {
-      "fingerprint": "afcbd2b00a832976",
+      "fingerprint": "bb89e201368bf3f6",
       "patterns": [],
       "repos": [
-        "dev-kp-eloper/BountyScout#1888"
+        "Rohank143/BountyScout#230"
       ],
       "count": 1,
       "max_amount": 50.0,
-      "first_seen": "2026-12-25T13:42:03Z",
-      "last_seen": "2026-12-25T13:42:03Z",
+      "first_seen": "2026-12-25T19:49:46Z",
+      "last_seen": "2026-12-25T19:49:46Z",
       "worst_verdict": "suspicious"
     },
     {
-      "fingerprint": "1de83fb19ae53030",
+      "fingerprint": "fb1ad471cce0ae3b",
       "patterns": [],
       "repos": [
-        "freedom-winds/BountyScout#1537"
+        "dev-kp-eloper/BountyScout#1889"
       ],
       "count": 1,
-      "max_amount": 80.0,
-      "first_seen": "2026-12-25T13:42:03Z",
-      "last_seen": "2026-12-25T13:42:03Z",
+      "max_amount": 100.0,
+      "first_seen": "2026-12-25T19:49:46Z",
+      "last_seen": "2026-12-25T19:49:46Z",
       "worst_verdict": "suspicious"
     },
     {
-      "fingerprint": "eff5744aac5fd76d",
+      "fingerprint": "33e9a4a035fb8103",
       "patterns": [],
       "repos": [
-        "adityasaxena15/bounty-hunter#36"
+        "freedom-winds/BountyScout#1538"
       ],
       "count": 1,
-      "max_amount": 430.0,
-      "first_seen": "2026-12-25T13:42:03Z",
-      "last_seen": "2026-12-25T13:42:03Z",
+      "max_amount": 100.0,
+      "first_seen": "2026-12-25T19:49:46Z",
+      "last_seen": "2026-12-25T19:49:46Z",
       "worst_verdict": "suspicious"
     },
     {
-      "fingerprint": "9c2cf6ebdd22bb46",
+      "fingerprint": "4d08904b4bf74b70",
       "patterns": [
-        "crypto-no-bank",
-        "no-kyc",
         "private-address"
       ],
       "repos": [
-        "BankrBot/skills#956"
+        "NoFxAiOS/nofx#1795"
       ],
       "count": 1,
       "max_amount": 50.0,
-      "first_seen": "2026-12-25T13:42:03Z",
-      "last_seen": "2026-12-25T13:42:03Z",
+      "first_seen": "2026-12-25T19:49:46Z",
+      "last_seen": "2026-12-25T19:49:46Z",
+      "worst_verdict": "suspicious"
+    },
+    {
+      "fingerprint": "518607fcde93ab4a",
+      "patterns": [
+        "private-address"
+      ],
+      "repos": [
+        "sybil-solutions/local-ai-registry#803"
+      ],
+      "count": 1,
+      "max_amount": 50.0,
+      "first_seen": "2026-12-25T19:49:46Z",
+      "last_seen": "2026-12-25T19:49:46Z",
+      "worst_verdict": "suspicious"
+    },
+    {
+      "fingerprint": "c49c50878ecac06f",
+      "patterns": [
+        "private-address"
+      ],
+      "repos": [
+        "liana-banyan/librarian-mcp#73"
+      ],
+      "count": 1,
+      "max_amount": 25.0,
+      "first_seen": "2026-12-25T19:49:46Z",
+      "last_seen": "2026-12-25T19:49:46Z",
+      "worst_verdict": "suspicious"
+    },
+    {
+      "fingerprint": "13ceb19dd2ab6d59",
+      "patterns": [
+        "private-address"
+      ],
+      "repos": [
+        "Solizardking/Crust#501"
+      ],
+      "count": 1,
+      "max_amount": null,
+      "first_seen": "2026-12-25T19:49:46Z",
+      "last_seen": "2026-12-25T19:49:46Z",
+      "worst_verdict": "suspicious"
+    },
+    {
+      "fingerprint": "1cf1ab6350f68d21",
+      "patterns": [
+        "crypto-no-bank",
+        "fixed-paid-after-merge",
+        "no-kyc"
+      ],
+      "repos": [
+        "liana-banyan/librarian-mcp#74"
+      ],
+      "count": 1,
+      "max_amount": 25.0,
+      "first_seen": "2026-12-25T19:49:46Z",
+      "last_seen": "2026-12-25T19:49:46Z",
       "worst_verdict": "scam"
     },
     {
-      "fingerprint": "9b9492a07463bd69",
+      "fingerprint": "4329d67f08b3eef4",
       "patterns": [
-        "delivery-team",
-        "no-kyc",
-        "private-address"
+        "crypto-no-bank",
+        "fixed-paid-after-merge",
+        "no-kyc"
       ],
       "repos": [
-        "welshDog/HyperCode-V1#85"
+        "NoFxAiOS/nofx#1797"
       ],
       "count": 1,
       "max_amount": 50.0,
-      "first_seen": "2026-12-25T13:42:03Z",
-      "last_seen": "2026-12-25T13:42:03Z",
+      "first_seen": "2026-12-25T19:49:46Z",
+      "last_seen": "2026-12-25T19:49:46Z",
       "worst_verdict": "scam"
     }
   ]
