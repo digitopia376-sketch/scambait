@@ -4,7 +4,7 @@
 clustering, a 2-second CLI verdict, a reusable GitHub Action, and a live
 public counter of bait detected.
 
-Live page: **https://digitopia376-sketch.github.io/scambait/**
+Live page: **https://bx1-dev.github.io/scambait/**
 
 ## Why
 
@@ -17,7 +17,7 @@ not vibes.
 ## Quickstart
 
 ```bash
-git clone https://github.com/digitopia376-sketch/scambait
+git clone https://github.com/Bx1-dev/scambait
 python cli.py https://github.com/owner/repo/issues/123
 ```
 
@@ -26,7 +26,7 @@ Exit codes: `0` clean · `1` suspicious · `2` scam. Set `GITHUB_TOKEN` to raise
 ## Use it in your own repo
 
 ```yaml
-- uses: digitopia376-sketch/scambait@main
+- uses: Bx1-dev/scambait@main
   with:
     url: ${{ github.event.issue.html_url }}
 ```
