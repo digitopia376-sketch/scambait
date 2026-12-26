@@ -1,70 +1,76 @@
 {
-  "updated": "2026-12-25T23:58:13Z",
-  "tracked_clusters": 10,
-  "flagged_issues": 10,
+  "updated": "2026-12-26T05:50:05Z",
+  "tracked_clusters": 16,
+  "flagged_issues": 16,
   "top": [
     {
-      "fingerprint": "528b0c1ceae7a0af",
-      "patterns": [],
-      "repos": [
-        "Rohank143/BountyScout#231"
-      ],
-      "count": 1,
-      "max_amount": 75.0,
-      "first_seen": "2026-12-25T23:58:13Z",
-      "last_seen": "2026-12-25T23:58:13Z",
-      "worst_verdict": "suspicious"
-    },
-    {
-      "fingerprint": "b857df31572a831b",
-      "patterns": [],
-      "repos": [
-        "dev-kp-eloper/BountyScout#1890"
-      ],
-      "count": 1,
-      "max_amount": 75.0,
-      "first_seen": "2026-12-25T23:58:13Z",
-      "last_seen": "2026-12-25T23:58:13Z",
-      "worst_verdict": "suspicious"
-    },
-    {
-      "fingerprint": "bf9f905e3278af9c",
-      "patterns": [],
-      "repos": [
-        "freedom-winds/BountyScout#1539"
-      ],
-      "count": 1,
-      "max_amount": 50.0,
-      "first_seen": "2026-12-25T23:58:13Z",
-      "last_seen": "2026-12-25T23:58:13Z",
-      "worst_verdict": "suspicious"
-    },
-    {
-      "fingerprint": "65979bc626e152d4",
-      "patterns": [
-        "crypto-no-bank"
-      ],
-      "repos": [
-        "mallonepay/pay-per-token-llm-gateway#138"
-      ],
-      "count": 1,
-      "max_amount": 75.0,
-      "first_seen": "2026-12-25T23:58:13Z",
-      "last_seen": "2026-12-25T23:58:13Z",
-      "worst_verdict": "suspicious"
-    },
-    {
-      "fingerprint": "723dd101cc5b7578",
+      "fingerprint": "7fc6e79bd10617fa",
       "patterns": [
         "private-address"
       ],
       "repos": [
-        "Hobie1Kenobi/agentic-crypto-swarm-prototype#52"
+        "NoFxAiOS/nofx#1806"
       ],
       "count": 1,
-      "max_amount": 75.0,
-      "first_seen": "2026-12-25T23:58:13Z",
-      "last_seen": "2026-12-25T23:58:13Z",
+      "max_amount": 50.0,
+      "first_seen": "2026-12-26T05:50:05Z",
+      "last_seen": "2026-12-26T05:50:05Z",
+      "worst_verdict": "suspicious"
+    },
+    {
+      "fingerprint": "8336e3412452a36e",
+      "patterns": [
+        "private-address"
+      ],
+      "repos": [
+        "gbdev/awesome-gbdev#288"
+      ],
+      "count": 1,
+      "max_amount": 50.0,
+      "first_seen": "2026-12-26T05:50:05Z",
+      "last_seen": "2026-12-26T05:50:05Z",
+      "worst_verdict": "suspicious"
+    },
+    {
+      "fingerprint": "6049997c95d39949",
+      "patterns": [
+        "private-address"
+      ],
+      "repos": [
+        "gbdev/pandocs#731"
+      ],
+      "count": 1,
+      "max_amount": 50.0,
+      "first_seen": "2026-12-26T05:50:05Z",
+      "last_seen": "2026-12-26T05:50:05Z",
+      "worst_verdict": "suspicious"
+    },
+    {
+      "fingerprint": "27ac0f9ecaac1801",
+      "patterns": [
+        "private-address"
+      ],
+      "repos": [
+        "liana-banyan/librarian-mcp#75"
+      ],
+      "count": 1,
+      "max_amount": 50.0,
+      "first_seen": "2026-12-26T05:50:05Z",
+      "last_seen": "2026-12-26T05:50:05Z",
+      "worst_verdict": "suspicious"
+    },
+    {
+      "fingerprint": "904cd72252edfec6",
+      "patterns": [
+        "private-address"
+      ],
+      "repos": [
+        "urllib3/urllib3#5513"
+      ],
+      "count": 1,
+      "max_amount": 100.0,
+      "first_seen": "2026-12-26T05:50:05Z",
+      "last_seen": "2026-12-26T05:50:05Z",
       "worst_verdict": "suspicious"
     }
   ]
