@@ -1,19 +1,56 @@
 {
-  "updated": "2026-12-26T18:04:48Z",
-  "tracked_clusters": 8,
-  "flagged_issues": 9,
+  "updated": "2026-12-26T21:46:45Z",
+  "tracked_clusters": 7,
+  "flagged_issues": 7,
   "top": [
     {
-      "fingerprint": "c603247bf8fcfe7e",
+      "fingerprint": "fb8aca7e6eb379af",
       "patterns": [],
       "repos": [
-        "itzebe/blackheart-public#11",
-        "itzebe/blackheart-toolkit#14"
+        "Rohank143/BountyScout#235"
       ],
-      "count": 2,
-      "max_amount": null,
-      "first_seen": "2026-12-26T18:04:48Z",
-      "last_seen": "2026-12-26T18:04:48Z",
+      "count": 1,
+      "max_amount": 200.0,
+      "first_seen": "2026-12-26T21:46:45Z",
+      "last_seen": "2026-12-26T21:46:45Z",
+      "worst_verdict": "suspicious"
+    },
+    {
+      "fingerprint": "04e4ccdbb3d5bcce",
+      "patterns": [],
+      "repos": [
+        "dev-kp-eloper/BountyScout#1894"
+      ],
+      "count": 1,
+      "max_amount": 200.0,
+      "first_seen": "2026-12-26T21:46:45Z",
+      "last_seen": "2026-12-26T21:46:45Z",
+      "worst_verdict": "suspicious"
+    },
+    {
+      "fingerprint": "f8edd8f53780d2a8",
+      "patterns": [],
+      "repos": [
+        "freedom-winds/BountyScout#1543"
+      ],
+      "count": 1,
+      "max_amount": 200.0,
+      "first_seen": "2026-12-26T21:46:45Z",
+      "last_seen": "2026-12-26T21:46:45Z",
+      "worst_verdict": "suspicious"
+    },
+    {
+      "fingerprint": "b26203064644958c",
+      "patterns": [
+        "private-address"
+      ],
+      "repos": [
+        "firecrawl/firecrawl#6694"
+      ],
+      "count": 1,
+      "max_amount": 50.0,
+      "first_seen": "2026-12-26T21:46:45Z",
+      "last_seen": "2026-12-26T21:46:45Z",
       "worst_verdict": "suspicious"
     },
     {
@@ -26,50 +63,8 @@
       ],
       "count": 1,
       "max_amount": 50.0,
-      "first_seen": "2026-12-26T18:04:48Z",
-      "last_seen": "2026-12-26T18:04:48Z",
-      "worst_verdict": "suspicious"
-    },
-    {
-      "fingerprint": "149ddb59b2987a81",
-      "patterns": [
-        "private-address"
-      ],
-      "repos": [
-        "NoFxAiOS/nofx#1818"
-      ],
-      "count": 1,
-      "max_amount": 50.0,
-      "first_seen": "2026-12-26T18:04:48Z",
-      "last_seen": "2026-12-26T18:04:48Z",
-      "worst_verdict": "suspicious"
-    },
-    {
-      "fingerprint": "bf99e16792f272a5",
-      "patterns": [
-        "private-address"
-      ],
-      "repos": [
-        "NoFxAiOS/nofx#1817"
-      ],
-      "count": 1,
-      "max_amount": 50.0,
-      "first_seen": "2026-12-26T18:04:48Z",
-      "last_seen": "2026-12-26T18:04:48Z",
-      "worst_verdict": "suspicious"
-    },
-    {
-      "fingerprint": "00312cbf5ee9ec1f",
-      "patterns": [
-        "private-address"
-      ],
-      "repos": [
-        "hanzoai/mcp#123"
-      ],
-      "count": 1,
-      "max_amount": 50.0,
-      "first_seen": "2026-12-26T18:04:48Z",
-      "last_seen": "2026-12-26T18:04:48Z",
+      "first_seen": "2026-12-26T21:46:45Z",
+      "last_seen": "2026-12-26T21:46:45Z",
       "worst_verdict": "suspicious"
     }
   ]
